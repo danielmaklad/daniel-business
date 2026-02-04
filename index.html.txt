@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel | Entreprise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <h1>DANIEL</h1>
+    <p>Jeune entrepreneur · Idées modernes</p>
+    <a href="#contact" class="btn">Me contacter</a>
+  </header>
+
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>À propos de moi</h2>
+      <p>
+        Je m’appelle Daniel. Je suis un adolescent entrepreneur,
+        motivé et passionné par la création et les projets modernes.
+      </p>
+    </section>
+
+    <section id="services">
+      <h2>Mes services</h2>
+      <div class="cards">
+        <div class="card">Service 1</div>
+        <div class="card">Service 2</div>
+        <div class="card">Service 3</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email : contact@daniel.com</p>
+      <button onclick="message()">Envoyer un message</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Daniel · Tous droits réservés</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+function message() {
+  alert("Merci pour votre message ! Daniel vous contactera bientôt.");
+}
